@@ -28,6 +28,14 @@ Paths in the notebook and dashboard are Windows paths; edit them for your machin
 
 
 
+\## Street photos
+
+street\_photos/ has the 20 photos of real-world street photos used in the comparison. They have no labels,
+
+readable licence plates have been covered. Location metadata was removed.
+
+
+
 \## Run
 
 Run the notebook, then: streamlit run dashboard/app.py
