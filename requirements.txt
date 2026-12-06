@@ -1,0 +1,11 @@
+ultralytics
+torch
+streamlit
+google-genai
+pydantic
+pandas
+numpy
+matplotlib
+opencv-python
+pillow
+altair

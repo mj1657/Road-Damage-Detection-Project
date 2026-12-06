@@ -1,0 +1,9 @@
+RDD2022/
+RDD_SPLIT/
+RDD_MY_STREET/
+runs/
+*.zip
+*.log
+__pycache__/
+.ipynb_checkpoints/
+.env
